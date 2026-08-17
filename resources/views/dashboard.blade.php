@@ -5,14 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     @vite('resources/css/app.css')
-    <title>Document</title>
+    <title>Home</title>
 
 </head>
 
 <body>
     <div class="max-w-7xl mx-auto p-6">
-
-
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
             <div>
                 <h1 class="text-2xl font-bold text-gray-900">Daftar Perusahaan</h1>
@@ -23,7 +21,6 @@
                 + Tambah Perusahaan
             </a>
         </div>
-
         <form>
             <div
                 class="bg-white p-4 rounded-xl shadow-sm border border-gray-100 mb-6 flex flex-col md:flex-row gap-4 justify-between">
@@ -124,7 +121,7 @@
 
                                 <td class="py-3.5 px-4">
                                     <div class="flex items-center justify-center gap-2">
-                                        <a href="#"
+                                        <a href="{{ route('detail-company', $company->id) }}"
                                             class="p-1.5 bg-green-500 text-black hover:text-blue-600 rounded-md hover:bg-blue-50 transition"
                                             title="Detail">
                                             <button> Lihat</button>

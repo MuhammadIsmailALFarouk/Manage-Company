@@ -20,7 +20,6 @@ class CompanyFactory extends Factory
     {
         $nameCompany = fake()->unique()->company();
         return [
-            'logo' => null,
             'name' =>$nameCompany,
             'slug' => Str::slug($nameCompany),
             'industry' => fake()->randomElement([
@@ -37,11 +36,7 @@ class CompanyFactory extends Factory
                 'Jakarta Selatan',
                 'Jakarta Barat'
             ]),
-            'country'=>'Indonesia',
-            'status' => fake()->randomElement([
-                'active',
-                'inactive'
-            ])
+            'country'=>'Indonesia'
         ];
     }
 }
